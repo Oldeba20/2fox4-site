@@ -17,6 +17,7 @@ export default defineConfig({
   // canonical). Eine echte 301 kann zusätzlich in der Server-.htaccess stehen.
   redirects: {
     '/referenzen/verein-buddy/': '/referenzen/eulenwart/',
+    '/referenzen/entspannungs-trainerin/': '/referenzen/healthy-horizons/',
   },
   integrations: [spieleCachebust()],
   vite: { plugins: [tailwindcss()] },

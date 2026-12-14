@@ -100,6 +100,72 @@ export interface Reference {
 
 export const references: Reference[] = [
   {
+    slug: "pflegeheime-waldfrieden",
+    category: "websites",
+    domain: "pflegeheime-waldfrieden.de",
+    image: "/images/referenzen/pflegeheime-waldfrieden.jpg",
+    mobileImage: "/images/referenzen/pflegeheime-waldfrieden-mobile",
+    mobileShots: [
+      { image: "/images/referenzen/pflegeheime-waldfrieden-mobile-winzlar", label: "Haus Winzlar" },
+      { image: "/images/referenzen/pflegeheime-waldfrieden-mobile-kosten", label: "Kosten nach Pflegegrad" },
+    ],
+    date: "2026",
+    title: "Pflegeheime Waldfrieden",
+    meta: "Pflegeheim",
+    liveUrl: "https://pflegeheime-waldfrieden.de",
+    featured: true,
+    story: {
+      challenge:
+        "Die Pflegeheime Waldfrieden sind ein Familienbetrieb, gegründet 1978, mit zwei Häusern in Rehburg-Loccum: eines mitten im Ortskern von Loccum, eines in Winzlar im Grünen, dort mit einem geschützten Bereich für Menschen mit Demenz. Die alte Website war in die Jahre gekommen und musste im Herbst 2026 vom Netz, weil die Software darunter nicht mehr sicher war. Wer einen Pflegeplatz sucht, ist oft unter Druck und braucht schnell drei Dinge: eine Telefonnummer, die Kosten und einen ehrlichen Eindruck vom Haus.",
+      solution:
+        "Weil die alte Seite nicht mehr erreichbar war, haben wir ihre Inhalte aus dem Internet-Archiv geborgen und mit der Geschäftsführung Seite für Seite neu geschrieben. Die Gestaltung ist barrierearm: große Grundschrift, ein Umschalter für die Schriftgröße, kräftige Kontraste und die Telefonnummern beider Häuser ganz oben auf jeder Seite. Loccum und Winzlar haben je eine eigene Seite. Pflegesätze und Eigenanteile stehen offen auf der Kostenseite, auf Handy und Tablet als Karten je Pflegegrad statt als breite Tabelle.\n\nDie Stellenangebote haben einen eigenen Menüpunkt, Anfragen kommen über ein schlankes Formular direkt beim Heim an. Das Logo haben wir aus dem Original als scharfe Vektorgrafik nachgezeichnet. Die Seite kommt ohne Cookies und ohne externe Dienste aus, auch die Schriften liegen auf dem eigenen Server.",
+      outcome:
+        "Die neue Website ist seit Dezember 2026 online.",
+      scope: [
+        "Relaunch & Webdesign",
+        "Barrierearme Gestaltung",
+        "Texte mit der Geschäftsführung",
+        "Eigene Seiten je Haus",
+        "Kostentabellen für Handy & Tablet",
+        "Anfrageformular & Stellenangebote",
+      ],
+      liveUrl: "https://pflegeheime-waldfrieden.de",
+    },
+  },
+  {
+    slug: "healthy-horizons",
+    category: "websites",
+    domain: "healthy-horizons.de",
+    image: "/images/referenzen/healthy-horizons.jpg",
+    mobileImage: "/images/referenzen/healthy-horizons-mobile",
+    mobileShots: [
+      { image: "/images/referenzen/healthy-horizons-mobile-kurse", label: "Kurse & Termine" },
+      { image: "/images/referenzen/healthy-horizons-mobile-freebie", label: "Landingpage Gratis-Audio" },
+    ],
+    date: "2026",
+    title: "Healthy Horizons",
+    meta: "Yoga & Entspannung",
+    liveUrl: "https://healthy-horizons.de",
+    featured: true,
+    story: {
+      challenge:
+        "Helena Stolle gibt in Apelern und Bad Nenndorf Yin Yoga, Entspannungstraining und Burnout-Beratung. Ihre Website hatten wir schon 2025 gebaut. Seitdem hatte sich ihr Angebot verändert: Die Kinderkurse sind weggefallen, Yin Yoga steht im Mittelpunkt. Die alte Seite zeigte noch das frühere Programm, ließ sich nur noch mühsam pflegen und bot keinen Weg, aus Besuchern Newsletter-Leser zu machen.",
+      solution:
+        "Beim Relaunch haben wir die Seite komplett neu gestaltet: Pflaume, Gold und Creme, weiche Formen und viel Ruhe. Helena kann Texte, Kurstermine und Blogbeiträge jetzt im normalen WordPress-Editor selbst ändern, Kopf- und Fußbereich pflegt sie an einer einzigen Stelle. Die Angebote sind übersichtlicher gebündelt: PMR und Autogenes Training auf einer Seite, Workshops, Retreats und Klangmassage auf einer anderen. Das Kontaktformular haben wir selbst gebaut, mit Spamschutz ohne Drittanbieter.\n\nNeu ist „Den Tag hinter dir lassen“: eine Landingpage, über die man sich per Double-Opt-in für ein kostenloses 22-Minuten-Audio mit Kurzanleitung anmeldet. Die Willkommensmail verschickt CleverReach automatisch. Alle alten Adressen leiten auf die passenden neuen Seiten weiter, damit bestehende Google-Platzierungen nicht verloren gehen.",
+      outcome:
+        "Die neue Website ist seit Dezember 2026 online.",
+      scope: [
+        "Relaunch & Webdesign",
+        "Selbst pflegbar im WordPress-Editor",
+        "Landingpage mit Gratis-Audio",
+        "Newsletter-Automation",
+        "Eigenes Kontaktformular",
+        "Weiterleitungen für Google",
+      ],
+      liveUrl: "https://healthy-horizons.de",
+    },
+  },
+  {
     slug: "lumioart",
     category: "onlineshops",
     domain: "lumioart.de",
@@ -874,34 +940,6 @@ export const references: Reference[] = [
         "Kontaktformular",
       ],
       liveUrl: "https://sad-sicherheit.de",
-    },
-  },
-  {
-    slug: "entspannungs-trainerin",
-    category: "websites",
-    domain: "healthy-horizons.de",
-    image: "/images/referenzen/healthy-horizons.jpg",
-    mobileImage: "/images/referenzen/entspannungs-trainerin-mobile",
-    mobileShots: [
-      { image: "/images/referenzen/entspannungs-trainerin-mobile-kursangebot-pmr", label: "Kursangebot PMR" },
-      { image: "/images/referenzen/entspannungs-trainerin-mobile-kinderkurse", label: "Kinderkurse" },
-    ],
-    date: "2025",
-    title: "Entspannungs-Trainerin",
-    meta: "Coaching",
-    liveUrl: "https://healthy-horizons.de",
-    featured: true,
-    story: {
-      challenge:
-        "Helena Schimrosczik bietet in Apelern Entspannungskurse, Workshops, Retreats und Beratung zu Stress und Burnout an. Ihre Formate richten sich an Kinder ebenso wie an Erwachsene kurz vor der Erschöpfung. Jeder soll schnell erkennen, welches Angebot zu ihm passt, und ohne Umwege zu einem Termin kommen.",
-      solution:
-        "Auf der Startseite sind alle Leistungen als Kacheln angeordnet, jede mit einem knappen Satz zum Inhalt. Jedes Angebot hat seine eigene Seite, etwa Progressive Muskelrelaxation mit Preisen für Einzelstunden und Achterkarte, die Kinderkurse, Retreats mit Alpakas oder Rentieren und Autogenes Training. Die Termine stehen unter „Kurse“, angefragt wird über das Kontaktformular. Helena stellt sich und ihre Qualifikationen auf einer separaten Seite vor.",
-      scope: [
-        "Webdesign",
-        "Angebotsseiten",
-        "Kurstermine & Anfrage",
-      ],
-      liveUrl: "https://healthy-horizons.de",
     },
   },
   {
