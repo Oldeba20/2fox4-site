@@ -294,6 +294,39 @@ export const references: Reference[] = [
     },
   },
   {
+    slug: "alena-schoessler",
+    category: "websites",
+    domain: "alena-schoessler.de",
+    image: "/images/referenzen/alena-schoessler.jpg",
+    mobileImage: "/images/referenzen/alena-schoessler-mobile",
+    mobileShots: [
+      { image: "/images/referenzen/alena-schoessler-mobile-termine", label: "Termine mit Jahresübersicht" },
+      { image: "/images/referenzen/alena-schoessler-mobile-muck-und-pipp", label: "Kinderbuch Muck & Pipp" },
+    ],
+    date: "2026",
+    title: "Alena Schößler — Lerntherapie",
+    meta: "Lerntherapie & Selbstbehauptung",
+    liveUrl: "https://alena-schoessler.de",
+    featured: true,
+    story: {
+      challenge:
+        "Alena Schößler arbeitet in Hilden als Lerntherapeutin, gibt Selbstbehauptungskurse für Kinder und berät Familien systemisch. Ihre erste Website hatten wir 2024 gebaut. Inzwischen war die Technik dahinter aufwendig abzusichern, die Kurstermine ließen sich nur umständlich pflegen, und mit ihrem Kinderbuch „Muck & Pipp und das Mutfunkeln“ war ein neues Thema dazugekommen.",
+      solution:
+        "Wir haben die Seite von Grund auf neu gebaut, schlank und ohne Baukasten. Das neue Design in Aubergine und Petrol nimmt die Farbe aus Alenas Logo auf. Alle Texte, Blogartikel und Adressen sind erhalten geblieben, damit Eltern und Google sie weiter finden. Auf der Startseite laufen ihre Google-Bewertungen als ruhiges Band durch, das Kinderbuch hat eine eigene Seite mit Kurzvideo und Link zur Buchseite.\n\nHerzstück ist der neue Terminbereich: eine Jahresübersicht, in der die Kurse neben den Schulferien in NRW stehen, dazu ein Kalender-Abo fürs Handy und ein Rückblick auf vergangene Kurse. Neue Termine trägt Alena selbst in einem eigenen Verwaltungsbereich ein, gesichert mit Zwei-Faktor-Anmeldung. Wer dort ein KI-Bild hochlädt, muss es kennzeichnen, auf der Seite erscheint es dann mit Hinweis. Die Website kommt ohne Tracking aus.",
+      outcome:
+        "Die neue Website ist seit Ende November 2026 online.",
+      scope: [
+        "Relaunch & Webdesign",
+        "Terminbereich mit Jahresübersicht",
+        "Verwaltung mit Zwei-Faktor-Anmeldung",
+        "Google-Bewertungen auf der Startseite",
+        "Seite zum Kinderbuch",
+        "Blog & Adressen übernommen",
+      ],
+      liveUrl: "https://alena-schoessler.de",
+    },
+  },
+  {
     slug: "kultur-stadthagen",
     category: "websites",
     domain: "kultur-stadthagen.de",
@@ -1031,35 +1064,6 @@ export const references: Reference[] = [
     date: "2025",
     title: "KI-Partei",
     meta: "Politik & KI",
-  },
-  {
-    slug: "ergotherapeutin-trainerin",
-    category: "websites",
-    domain: "alena-schoessler.de",
-    image: "/images/referenzen/alena-schoessler.jpg",
-    mobileImage: "/images/referenzen/ergotherapeutin-trainerin-mobile",
-    mobileShots: [
-      { image: "/images/referenzen/ergotherapeutin-trainerin-mobile-lerntherapie", label: "Lerntherapie" },
-      { image: "/images/referenzen/ergotherapeutin-trainerin-mobile-selbstbehauptungskurse", label: "Selbstbehauptungskurse" },
-    ],
-    date: "2024",
-    title: "Alena Schößler — Lerntherapie",
-    meta: "Therapie",
-    liveUrl: "https://alena-schoessler.de",
-    featured: true,
-    story: {
-      challenge:
-        "Alena Schößler arbeitet in Hilden als Lerntherapeutin, gibt Selbstbehauptungskurse für Kinder und bietet systemische Beratung für Familien an. Eltern kommen meist mit einem konkreten Anliegen, etwa Problemen beim Lesen und Rechnen oder Ärger auf dem Schulhof. Bevor sie sich melden, sollen sie verstehen, was hinter den Angeboten steckt, wie der Ablauf aussieht und wer die Therapeutin ist.",
-      solution:
-        "Die Startseite trennt die Angebote für das Kind von denen für die ganze Familie und nennt jeweils die wichtigsten Eckdaten wie Dauer und Hausbesuche. Auf der Lerntherapie-Seite geht es um LRS und Dyskalkulie und ihre typischen Anzeichen, die Kursseite beschreibt Ansatz und Methoden des Trainings. Ausbildung, Werdegang und Mitgliedschaften sind ebenfalls auf der Startseite zusammengefasst. Hinzu kommen ein Terminkalender für die Kurse, ein Blog mit Elternthemen und ein Formular für das unverbindliche Erstgespräch.",
-      scope: [
-        "Webdesign",
-        "Terminkalender",
-        "Blog",
-        "Erstgespräch-Anfrage",
-      ],
-      liveUrl: "https://alena-schoessler.de",
-    },
   },
   {
     slug: "psychologischer-coach",

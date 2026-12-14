@@ -18,6 +18,7 @@ export default defineConfig({
   redirects: {
     '/referenzen/verein-buddy/': '/referenzen/eulenwart/',
     '/referenzen/entspannungs-trainerin/': '/referenzen/healthy-horizons/',
+    '/referenzen/ergotherapeutin-trainerin/': '/referenzen/alena-schoessler/',
   },
   integrations: [spieleCachebust()],
   vite: { plugins: [tailwindcss()] },
