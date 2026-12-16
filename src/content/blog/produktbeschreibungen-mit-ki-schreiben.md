@@ -144,7 +144,7 @@ Saisonale Effekte verzerren den Vergleich. Gerade im Weihnachtsgeschäft steigen
 
 Die reinen Werkzeugkosten sind für kleine Shops überschaubar. Ein geschäftliches Konto bei einem KI-Anbieter kostet pro Person im Monat meist einen niedrigen zweistelligen Betrag. Funktionen, die im Shopsystem bereits eingebaut sind, verursachen oft keine Zusatzkosten, die Verfügbarkeit hängt aber von Tarif und Sprache ab. Bei automatisierten Abläufen über eine Programmierschnittstelle zahlst du nach Verbrauch. Für Produkttexte von 150 bis 200 Wörtern bewegt sich das in einem Bereich, der im Vergleich zur eingesparten Arbeitszeit kaum ins Gewicht fällt.
 
-Der größere Posten ist deine eigene Zeit für die Einrichtung: Datentabelle anlegen, Vorlage schreiben und testen, Prüfablauf festlegen. Plane dafür ein bis zwei Arbeitstage ein. Das ist gut investiert, denn danach sinkt der Aufwand pro Produkt deutlich.
+Der größere Posten ist deine eigene Zeit für die Einrichtung: Datentabelle anlegen, Vorlage schreiben und testen, Prüfablauf festlegen. Plane dafür ein bis zwei Arbeitstage ein. Das ist gut investiert, denn danach sinkt der Aufwand pro Produkt deutlich. Wie sich das gegenüber Textplattform und Texter rechnet, zeigt unser [Kostenvergleich für Produktbeschreibungen](/blog/produktbeschreibungen-schreiben-lassen-kosten/).
 
 ## Typische Fehler, die wir in Shops sehen
 
