@@ -50,6 +50,8 @@ KI ist in der Verwaltung dort stark, wo viel Text anfällt, Regeln klar sind und
 
 Ein Bauamt, das eingehende Bauanträge von einer KI auf fehlende Unterlagen prüfen lässt, spart Zeit und Rückfragen. Ein Bürgerbüro, das Standardfragen über einen Chatbot beantwortet, entlastet das Telefon. Ein Ordnungsamt, das seine internen Dienstanweisungen über eine KI-Suche durchsuchbar macht, hilft vor allem neuen Kolleginnen und Kollegen. Das ersetzt die Sachbearbeitung nicht, es nimmt ihr Routine ab.
 
+Was ein Bürger-Chatbot konkret kostet, welche kostenlosen Verbundlösungen es gibt und wie die Einführung in 90 Tagen gelingt, zeigen wir im Beitrag [KI-Chatbot für Kommunen](/blog/ki-chatbot-kommune/).
+
 ## Warum sind lokale KI-Systeme für Behörden so interessant?
 
 Ein lokales KI-System ist eine KI-Anwendung, deren Sprachmodell auf Hardware läuft, die die Behörde selbst kontrolliert. Das kann ein Server im eigenen Rechenzentrum sein, ein System beim kommunalen IT-Dienstleister oder eine Landescloud. Die Eingaben verlassen dabei nicht die Infrastruktur der Verwaltung. Das ist der entscheidende Unterschied zu bekannten Cloud-Diensten, bei denen jede Anfrage an ein Rechenzentrum des Anbieters geht, häufig außerhalb der EU.
