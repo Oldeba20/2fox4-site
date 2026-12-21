@@ -82,8 +82,8 @@ test("Jede App steht direkt hinter ihrer Website", () => {
   }
 });
 
-test("Lumioart ist als neueste Referenz angelegt", () => {
-  const l = references[0];
+test("Lumioart ist als Onlineshop-Case-Study angelegt", () => {
+  const l = references.find((r) => r.slug === "lumioart");
   assert.equal(l.slug, "lumioart");
   assert.equal(l.category, "onlineshops");
   assert.equal(l.liveUrl, "https://lumioart.de");
@@ -118,4 +118,13 @@ test("Keine Platzhaltertexte und vollständige Case Studies", () => {
     assert.ok(r.story.challenge.length > 80 && r.story.solution.length > 200, r.slug);
     assert.ok(r.story.scope.length >= 3, r.slug);
   }
+});
+
+test("KG-Tech: neueste Referenz, Onlineshop mit Shopsystem, Case Study mit Handy-Ansichten", () => {
+  const r = references[0];
+  assert.equal(r.slug, "kg-tech");
+  assert.equal(r.category, "onlineshops");
+  assert.match(r.meta, /^WooCommerce · /);
+  assert.ok(r.featured && r.story);
+  assert.equal((r.mobileShots ?? []).length, 2);
 });

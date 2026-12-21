@@ -100,6 +100,39 @@ export interface Reference {
 
 export const references: Reference[] = [
   {
+    slug: "kg-tech",
+    category: "onlineshops",
+    domain: "kg-tech.de",
+    image: "/images/referenzen/kg-tech.jpg",
+    mobileImage: "/images/referenzen/kg-tech-mobile",
+    mobileShots: [
+      { image: "/images/referenzen/kg-tech-mobile-produkt", label: "Produktseite mit Ausführungen" },
+      { image: "/images/referenzen/kg-tech-mobile-granit", label: "Granit-Partnershop" },
+    ],
+    date: "2026",
+    title: "KG-Tech Landtechnik",
+    meta: "WooCommerce · Onlineshop",
+    liveUrl: "https://www.kg-tech.de",
+    featured: true,
+    story: {
+      challenge:
+        "KG-Tech Landtechnik aus Hessisch Oldendorf verkauft Frontlader-Anbaugeräte, Hydraulik, Grünland- und Weidetechnik an Landwirte in Deutschland und Österreich. Der alte Shop lief auf einem Baukastensystem und kam an seine Grenzen: Versandkosten waren pro Artikel fest eingetragen, egal ob eine Schaufel mit 300 kg per Spedition kam, der eigene Fahrer sie in der Region auslieferte oder der Kunde sie abholte. Die Kunden wollen schnell und ohne Umwege das passende Gerät finden, auch am Handy.",
+      solution:
+        "Wir haben den Shop komplett neu aufgebaut: rund 240 Produkte mit über 500 Ausführungen, 139 Kategorien und mehr als 600 Bildern aus dem alten System übernommen. Die Gestaltung ist bewusst schlicht und gut lesbar, mit großem Mega-Menü, Angebots-Slider auf der Startseite und klaren Ausführungstabellen auf den Produktseiten.\n\nHerzstück ist ein eigenes Versandmodul mit sieben Versandarten: Paket, Spedition, Großgeräte, Herstellerversand, Staffelpreise für Weidepanels, Granit-Teile und die Tour des eigenen Fahrers im Umkreis von 150 km. Der Warenkorb berechnet die Versandkosten automatisch und wählt die Fahrertour nur, wenn sie günstiger ist. Abholung vor Ort ist kostenlos. Der Granit-Partnershop mit 10 % Kundenvorteil ist jetzt prominent eingebunden. Aufgebaut wurde alles parallel auf einer Testumgebung, umgeschaltet erst nach der Freigabe durch KG-Tech. Alle alten Adressen leiten auf die passenden neuen Seiten weiter.",
+      outcome:
+        "Der neue Shop ist seit Dezember 2026 online. KG-Tech legt neue Artikel und Preise selbst an.",
+      scope: [
+        "Shop-Relaunch & Design",
+        "Datenübernahme aus dem alten Shop",
+        "Eigenes Versandmodul",
+        "Mega-Menü & Angebots-Slider",
+        "Granit-Partnershop eingebunden",
+        "Umzug & Weiterleitungen für Google",
+      ],
+      liveUrl: "https://www.kg-tech.de",
+    },
+  },
+  {
     slug: "pflegeheime-waldfrieden",
     category: "websites",
     domain: "pflegeheime-waldfrieden.de",
