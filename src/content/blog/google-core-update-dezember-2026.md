@@ -137,6 +137,8 @@ Drei Dinge kannst du vor dem Januar-Update sinnvoll erledigen:
 2. **Echt aktualisieren.** Prüfe die Angaben, korrigiere Veraltetes und ergänze, was sich geändert hat. Erst dann bekommt die Seite ein neues Änderungsdatum. Wer nur das Datum ändert, verspricht Aktualität, die nicht da ist.
 3. **Jahreszahlen bewusst einsetzen.** Ein Titel mit „2025“ wirkt im Januar 2027 alt. Entweder du pflegst ihn jedes Jahr, oder du lässt die Jahreszahl weg, wenn der Inhalt zeitlos ist.
 
+Wie du dabei Schritt für Schritt vorgehst, zeigt unsere Anleitung [alte Blogbeiträge aktualisieren](/blog/alte-blogbeitraege-aktualisieren/).
+
 ## Was das Dezember-Update mit KI-Suche zu tun hat
 
 Die beiden Schwerpunkte des Updates passen zu einer Entwicklung, die wir schon länger beobachten. Lange, gesprächsartige Fragen sind genau das, was Menschen im KI-Modus von Google, in ChatGPT oder Perplexity stellen. Seiten, die solche Fragen konkret und verlässlich beantworten, haben dort gute Chancen, als Quelle genannt zu werden.
