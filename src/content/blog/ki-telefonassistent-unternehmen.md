@@ -167,6 +167,8 @@ Gut geeignet ist ein KI-Telefonassistent für Betriebe, die regelmäßig Anrufe 
 
 Weniger sinnvoll ist er, wenn bei dir fünf Anrufe pro Woche eingehen, wenn fast jedes Gespräch eine Beratung ist oder wenn deine Kundschaft den persönlichen Draht ausdrücklich erwartet. Dann hilft es oft mehr, feste Telefonzeiten zu nennen, eine Online-Terminbuchung auf die Website zu setzen und das Kontaktformular so zu bauen, dass die wichtigen Angaben gleich mitkommen.
 
+Ob statt der KI ein Telefonservice mit echten Menschen besser passt, vergleichen wir im Beitrag [Telefonservice oder KI-Telefonassistent](/blog/telefonservice-oder-ki-telefonassistent/).
+
 ## Fazit: Als Vertretung stark, als Ersatz schwach
 
 Ein KI-Telefonassistent ist für kleine Unternehmen heute eine brauchbare Vertretung. Die Kosten sind überschaubar, er lässt sich in wenigen Tagen testen und fängt Anrufe auf, die sonst im Nichts landen. Er ersetzt aber niemanden, der zuhört, abwägt und entscheidet. Sag ihn ehrlich an, halte seine Aufgaben eng und arbeite die Notizen wirklich ab. Dann kommen auch skeptische Anrufer eher damit zurecht.
